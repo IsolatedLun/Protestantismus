@@ -1,3 +1,38 @@
 [gd_scene format=3 uid="uid://b4sabgnuu1agt"]
 
+[ext_resource type="Script" uid="uid://c37pblwumyiya" path="res://Scripts/Player/Controller.cs" id="1_v0iea"]
+[ext_resource type="Script" uid="uid://cv54gtc7l3vy7" path="res://Scripts/Player/Interactor.cs" id="2_6t5aa"]
+[ext_resource type="Script" uid="uid://bmp552i67j50x" path="res://Scripts/Player/Crosshair.cs" id="2_cvnsp"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_f60y1"]
+
 [node name="Player" type="CharacterBody3D" unique_id=753898586]
+script = ExtResource("1_v0iea")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1803103517]
+shape = SubResource("CylinderShape3D_f60y1")
+
+[node name="Head" type="Marker3D" parent="." unique_id=1735766049]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Cam" type="Camera3D" parent="Head" unique_id=1225960133]
+unique_name_in_owner = true
+
+[node name="InteractRay" type="RayCast3D" parent="Head" unique_id=1323992040]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+target_position = Vector3(0, -4, 0)
+collision_mask = 4
+script = ExtResource("2_6t5aa")
+
+[node name="UI" type="Control" parent="." unique_id=1505825546]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Crosshair" type="Node2D" parent="UI" unique_id=1023223058]
+script = ExtResource("2_cvnsp")

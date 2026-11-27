@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://se4hjagwml71"]
 
+[ext_resource type="PackedScene" uid="uid://b4sabgnuu1agt" path="res://Scenes/player.tscn" id="1_jjgbg"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_15vxl"]
 
 [sub_resource type="Sky" id="Sky_lf6yk"]
@@ -21,3 +23,9 @@ environment = SubResource("Environment_ipobp")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Envr" unique_id=883755917]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=753898586 instance=ExtResource("1_jjgbg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1292413552]
+use_collision = true
