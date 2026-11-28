@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ca86as7c505yx"]
+
+[ext_resource type="Texture2D" uid="uid://cyw8pi8uwugyc" path="res://Assets/Textures/ProtoGridGrey.png" id="1_1cmsq"]
+
+[resource]
+albedo_texture = ExtResource("1_1cmsq")
+uv1_triplanar = true
+uv1_triplanar_sharpness = 16.0
+texture_filter = 0

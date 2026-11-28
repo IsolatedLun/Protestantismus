@@ -36,3 +36,4 @@ mouse_filter = 2
 
 [node name="Crosshair" type="Node2D" parent="UI" unique_id=1023223058]
 script = ExtResource("2_cvnsp")
+radius = 6.0
