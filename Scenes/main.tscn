@@ -22,6 +22,8 @@ ambient_light_source = 3
 reflected_light_source = 2
 tonemap_mode = 3
 ssao_enabled = true
+glow_enabled = true
+adjustment_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rfnqf"]
 
@@ -424,32 +426,32 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20, 
 
 [node name="Map" parent="." unique_id=430793934 instance=ExtResource("2_bo1nx")]
 
-[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="0" unique_id=159410812]
+[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="0" unique_id=1112379084]
 material_override = ExtResource("4_jjvhh")
 
-[node name="SepColumn" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1022824975) index="0" unique_id=407969825]
+[node name="SepColumn" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 455664236) index="0" unique_id=1903968652]
 material_override = ExtResource("4_jjvhh")
 
-[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1022824975) index="1" unique_id=410622500]
+[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 455664236) index="1" unique_id=1274576862]
 material_override = ExtResource("3_8gbba")
 
-[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1022824975) index="2" unique_id=548728599]
+[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 455664236) index="2" unique_id=696173648]
 material_override = ExtResource("3_8gbba")
 
-[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="2" unique_id=106306187]
+[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="2" unique_id=657382504]
 material_override = ExtResource("3_8gbba")
 
-[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="3" unique_id=1820095836]
+[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="3" unique_id=2129367852]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 13.520226, 0.06430325)
 material_override = ExtResource("5_kry3j")
 
-[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="4" unique_id=313316587]
+[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="4" unique_id=1127470614]
 material_override = ExtResource("3_8gbba")
 
-[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="5" unique_id=736490306]
+[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="5" unique_id=394575087]
 material_override = ExtResource("3_8gbba")
 
-[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 353619465) index="6" unique_id=2100399625]
+[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1212692281) index="6" unique_id=1928996379]
 material_override = ExtResource("4_jjvhh")
 cast_shadow = 0
 
