@@ -3,8 +3,15 @@
 [ext_resource type="Script" uid="uid://c37pblwumyiya" path="res://Scripts/Player/Controller.cs" id="1_v0iea"]
 [ext_resource type="Script" uid="uid://cv54gtc7l3vy7" path="res://Scripts/Player/Interactor.cs" id="2_6t5aa"]
 [ext_resource type="Script" uid="uid://bmp552i67j50x" path="res://Scripts/Player/Crosshair.cs" id="2_cvnsp"]
+[ext_resource type="Script" uid="uid://d2roru2j4i4y5" path="res://Scripts/Player/Inspector.cs" id="4_vgqql"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_f60y1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6t5aa"]
+font_size = 28
+
+[sub_resource type="LabelSettings" id="LabelSettings_vgqql"]
+font_size = 22
 
 [node name="Player" type="CharacterBody3D" unique_id=753898586]
 script = ExtResource("1_v0iea")
@@ -37,3 +44,32 @@ mouse_filter = 2
 [node name="Crosshair" type="Node2D" parent="UI" unique_id=1023223058]
 script = ExtResource("2_cvnsp")
 radius = 6.0
+
+[node name="Inspector" type="MarginContainer" parent="UI" unique_id=377795196]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_bottom = 20
+script = ExtResource("4_vgqql")
+
+[node name="Container" type="VBoxContainer" parent="UI/Inspector" unique_id=1992457721]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="UI/Inspector/Container" unique_id=1601188590]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Placeholder Title"
+label_settings = SubResource("LabelSettings_6t5aa")
+
+[node name="Description" type="Label" parent="UI/Inspector/Container" unique_id=1262283903]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Placeholder Description"
+label_settings = SubResource("LabelSettings_vgqql")

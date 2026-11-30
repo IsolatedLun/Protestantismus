@@ -1,6 +1,7 @@
 # Custom ignores
 .vscode
 .zed
+*-autosave.kra
 
 *.*~
 *.unwrap_cache
