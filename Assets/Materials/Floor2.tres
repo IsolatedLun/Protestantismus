@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jkp82d500oxx"]
+
+[ext_resource type="Texture2D" uid="uid://motc714rx01g" path="res://Assets/Textures/GoldPattern.png" id="1_0bydf"]
+
+[resource]
+albedo_texture = ExtResource("1_0bydf")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 16.0
+texture_filter = 0

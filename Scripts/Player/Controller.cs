@@ -1,6 +1,8 @@
 using Godot;
 
 public partial class Controller : CharacterBody3D {
+    GameAuto gameAuto;
+
     [Export] float mouseSens = 0.16f;
     [Export] float walkSpeed = 3f;
     [Export] float sprintSpeed = 6f;
@@ -27,8 +29,11 @@ public partial class Controller : CharacterBody3D {
     }
 
     public override void _Ready() {
+        gameAuto = this.GetNode<GameAuto>(Consts.Paths.GAME_AUTO);
         nHead = this.GetNode<Marker3D>("%Head");
         nCam = this.GetNode<Camera3D>("%Cam");
+
+        gameAuto.Player = this;
     }
 
     public override void _Process(double dt) {

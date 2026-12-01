@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b68yoxunitnmx"
+path="res://.godot/imported/J. S. Bach - Jesus bleibet meine Freude BWV 147.mp3-5a522b11ba62bacd704fbd991e152097.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audios/J. S. Bach - Jesus bleibet meine Freude BWV 147.mp3"
+dest_files=["res://.godot/imported/J. S. Bach - Jesus bleibet meine Freude BWV 147.mp3-5a522b11ba62bacd704fbd991e152097.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

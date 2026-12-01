@@ -3,6 +3,8 @@
 .zed
 *-autosave.kra
 
+/Assets/Models/
+
 *.*~
 *.unwrap_cache
 

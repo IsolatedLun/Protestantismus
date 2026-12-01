@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://uwauw2l8m08w"]
+
+[ext_resource type="Texture2D" uid="uid://c583nx5fhup83" path="res://Assets/Textures/WoodPattern.png" id="1_pd3t2"]
+
+[resource]
+albedo_texture = ExtResource("1_pd3t2")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 16.0
+texture_filter = 0

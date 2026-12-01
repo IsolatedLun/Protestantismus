@@ -7,14 +7,17 @@ public static class Consts {
         public const string Backward = "Backward";
         public const string Left = "Left";
         public const string Right = "Right";
+        public const string Space = "Space";
         public const string Sprint = "Sprint";
         public const string Interact = "Interact";
         public const string MouseWheelUp = "MouseWheelUp";
         public const string MouseWheelDown = "MouseWheelDown";
         public const string MouseMiddle = "MouseMiddle";
+        public const string TeleportBack = "TeleportBack";
     }
 
     public static class Paths {
         public const string SIGNAL_BUS = "/root/SignalBus";
+        public const string GAME_AUTO = "/root/GameAuto";
     }
 }

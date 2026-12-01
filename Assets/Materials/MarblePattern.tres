@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ds4lerj0ol4lp"]
+
+[ext_resource type="Texture2D" uid="uid://bibc2ssoaoksy" path="res://Assets/Textures/MarblePattern.png" id="1_jdrk4"]
+
+[resource]
+albedo_texture = ExtResource("1_jdrk4")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 16.0
+texture_filter = 0

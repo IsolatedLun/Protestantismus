@@ -10,4 +10,9 @@ public partial class SignalBus : Node {
 
     [Signal] public delegate void InteractEnterEventHandler(Node3D parent);
     [Signal] public delegate void InteractExitEventHandler(Node3D parent);
+
+    [Signal] public delegate void PlayAudioEventHandler(AudioStream audio, string lyrics);
+    [Signal] public delegate void StopAudioEventHandler();
+
+    [Signal] public delegate void TeleportEventHandler(Node3D point);
 }

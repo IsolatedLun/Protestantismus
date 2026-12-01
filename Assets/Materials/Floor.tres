@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dm5qr2e7cixou"]
+
+[ext_resource type="Texture2D" uid="uid://bbkhyjysw2381" path="res://Assets/Textures/RedPattern.png" id="1_n1btf"]
+
+[resource]
+albedo_texture = ExtResource("1_n1btf")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 16.0
+texture_filter = 0

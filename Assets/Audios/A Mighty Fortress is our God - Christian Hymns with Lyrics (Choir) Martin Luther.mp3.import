@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ciqscb3j24s63"
+path="res://.godot/imported/A Mighty Fortress is our God - Christian Hymns with Lyrics (Choir) Martin Luther.mp3-edb93baf99f058f2c19bf408e3378a79.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audios/A Mighty Fortress is our God - Christian Hymns with Lyrics (Choir) Martin Luther.mp3"
+dest_files=["res://.godot/imported/A Mighty Fortress is our God - Christian Hymns with Lyrics (Choir) Martin Luther.mp3-edb93baf99f058f2c19bf408e3378a79.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
