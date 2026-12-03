@@ -692,9 +692,15 @@ environment = SubResource("Environment_ipobp")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Envr" unique_id=883755917]
 transform = Transform3D(0.99999994, 0, 0, 0, -4.3711385e-08, 1, 0, -0.99999994, -4.371139e-08, 0, 0, 0)
-light_color = Color(0.9882038, 0.71268135, 0.6244414, 1)
-light_energy = 1.5
 shadow_enabled = true
+
+[node name="InteractComp" type="Node" parent="." unique_id=379706278]
+script = ExtResource("8_d1ilt")
+
+[node name="InspectableComp" type="Node" parent="." unique_id=1354160328]
+script = ExtResource("9_6iyac")
+title = "95 Theses"
+description = ""
 
 [node name="Managers" type="Node" parent="." unique_id=857189113]
 
@@ -713,25 +719,10 @@ sprintSpeed = 8.0
 
 [node name="Map" parent="." unique_id=430793934 instance=ExtResource("2_bo1nx")]
 
-[node name="BulletinBoard" parent="Map" index="0" unique_id=88966161]
-transform = Transform3D(-1.0392305, 0, -0.6000001, 0, 1.1999999, 0, 0.6000001, 0, -1.0392305, -8.9892235, 2.6100001, 13.03661)
-visible = false
-
-[node name="StaticBody3D" parent="Map/BulletinBoard" index="0" unique_id=691118390]
-collision_layer = 5
-
-[node name="InteractComp" type="Node" parent="Map/BulletinBoard/StaticBody3D" index="1" unique_id=379706278]
-script = ExtResource("8_d1ilt")
-
-[node name="InspectableComp" type="Node" parent="Map/BulletinBoard/StaticBody3D" index="2" unique_id=1354160328]
-script = ExtResource("9_6iyac")
-title = "95 Theses"
-description = ""
-
-[node name="Cassette" parent="Map" index="1" unique_id=553249846]
+[node name="Cassette" parent="Map" index="0" unique_id=705715047]
 transform = Transform3D(7.934714e-08, -0.60621774, -0.34999996, -0.70000005, -3.059798e-08, -1.0569707e-07, 7.6237356e-08, 0.34999996, -0.60621774, 2.024738, 1.1653852, 2.3996243)
 
-[node name="StaticBody3D" parent="Map/Cassette" index="0" unique_id=603418351]
+[node name="StaticBody3D" parent="Map/Cassette" index="0" unique_id=1612692457]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/Cassette/StaticBody3D" index="1" unique_id=474024117]
@@ -772,10 +763,10 @@ Let goods and kindred go, this mortal life also;
 The body they may kill: God’s truth abideth still,
 His kingdom is forever."
 
-[node name="ChurchDoor" parent="Map" index="2" unique_id=1125171215]
+[node name="ChurchDoor" parent="Map" index="1" unique_id=1191260185]
 transform = Transform3D(-4.54262e-08, -1.0392305, 0.59999996, 1.1999999, -5.245366e-08, 0, 2.622683e-08, 0.59999996, 1.0392305, -2.0976515, 0, 7.796605)
 
-[node name="StaticBody3D" parent="Map/ChurchDoor" index="0" unique_id=2002702906]
+[node name="StaticBody3D" parent="Map/ChurchDoor" index="0" unique_id=295255232]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/ChurchDoor/StaticBody3D" index="1" unique_id=205658711]
@@ -788,17 +779,17 @@ description = "Martin Luther wrote the 95 Theses in 1517 to spark debate about t
 People were told could reduce punishment for sin. He argued that forgiveness and genuine repentance couldn’t simply be bought. 
 He initially wanted reform within the Catholic Church, not a break from it."
 
-[node name="Cross" parent="Map" index="3" unique_id=2053828957]
+[node name="Cross" parent="Map" index="2" unique_id=381894430]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.1, 3.6176472, 0)
 
-[node name="Divider" parent="Map" index="4" unique_id=334012819]
+[node name="Divider" parent="Map" index="3" unique_id=470408989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1, 0)
 material_override = ExtResource("13_6vcvc")
 
-[node name="Floor_001" parent="Map" index="5" unique_id=687219803]
+[node name="Floor_001" parent="Map" index="4" unique_id=1760243361]
 material_override = ExtResource("9_6vcvc")
 
-[node name="HallwayLights" type="Node3D" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="0" unique_id=726134480]
+[node name="HallwayLights" type="Node3D" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="0" unique_id=726134480]
 
 [node name="Start" type="AreaLight3D" parent="Map/Hallway/HallwayLights" unique_id=163305040]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 14, 10, 0)
@@ -835,36 +826,43 @@ light_energy = 16.0
 shadow_enabled = true
 area_range = 24.0
 
-[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="1" unique_id=236799005]
+[node name="End2" type="AreaLight3D" parent="Map/Hallway/HallwayLights" unique_id=1376107184]
+transform = Transform3D(0.8231505, 0.097957864, 0.5593099, -0.5620128, -1.1031011e-08, 0.8271286, 0.08102375, -0.99519056, 0.05505357, -8.644457, 3.273796, 0)
+light_color = Color(0.93392986, 0.66025466, 0.5951101, 1)
+light_energy = 16.0
+shadow_enabled = true
+area_range = 13.625
+
+[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="1" unique_id=2034451089]
 material_override = ExtResource("11_ueoa1")
 
-[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 122686461) index="0" unique_id=614601518]
+[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1563785386) index="0" unique_id=1091202908]
 material_override = ExtResource("12_7k868")
 
-[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 122686461) index="3" unique_id=867612701]
+[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1563785386) index="3" unique_id=556135824]
 material_override = ExtResource("12_7k868")
 
-[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="3" unique_id=1660958039]
+[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="3" unique_id=1596734782]
 material_override = ExtResource("9_6vcvc")
 
-[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="4" unique_id=541668823]
+[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="4" unique_id=560823335]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 13.520226, 0.06430325)
 material_override = ExtResource("5_kry3j")
 
-[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="5" unique_id=286189974]
+[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="5" unique_id=1577865018]
 material_override = ExtResource("12_7k868")
 
-[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="6" unique_id=264913131]
+[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="6" unique_id=2014633789]
 material_override = ExtResource("12_7k868")
 
-[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 505200172) index="7" unique_id=685776071]
+[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="7" unique_id=1734649078]
 material_override = ExtResource("13_6vcvc")
 cast_shadow = 0
 
-[node name="LutherBible" parent="Map" index="7" unique_id=783647831]
+[node name="LutherBible" parent="Map" index="6" unique_id=418835999]
 transform = Transform3D(1.8545173e-08, -0.42426413, 0.424264, -0.6000001, -2.6226838e-08, -4.5576717e-15, 1.8545173e-08, -0.424264, -0.42426413, 1.9252132, 1.2679864, 3.3374932)
 
-[node name="StaticBody3D" parent="Map/LutherBible" index="0" unique_id=1887738296]
+[node name="StaticBody3D" parent="Map/LutherBible" index="0" unique_id=62201778]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/LutherBible/StaticBody3D" index="1" unique_id=1021968651]
@@ -875,19 +873,19 @@ script = ExtResource("9_6iyac")
 title = "Martin Luther's 1534 Bible"
 description = ""
 
-[node name="NinetyFiveThesis1" parent="Map" index="8" unique_id=124906768]
+[node name="NinetyFiveThesis1" parent="Map" index="7" unique_id=241169778]
 transform = Transform3D(3.028414e-08, -0.6928204, -0.39999986, -0.8, -3.4969112e-08, 1.4210855e-15, -1.748455e-08, 0.39999986, -0.6928204, -1.5936127, 2.6029735, 8.459618)
 
-[node name="NinetyFiveThesis2" parent="Map" index="9" unique_id=927215690]
+[node name="NinetyFiveThesis2" parent="Map" index="8" unique_id=1494750032]
 transform = Transform3D(3.028414e-08, -0.6928204, -0.39999986, -0.8, -3.4969112e-08, 1.4210855e-15, -1.748455e-08, 0.39999986, -0.6928204, -2.0334058, 2.6029737, 7.703431)
 
-[node name="PaintingV1" parent="Map" index="10" unique_id=1380624322]
+[node name="PaintingV1" parent="Map" index="9" unique_id=1772063438]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16, 2.8, 9.7)
 
-[node name="PaintingV1Tex" parent="Map/PaintingV1" index="0" unique_id=838770008]
+[node name="PaintingV1Tex" parent="Map/PaintingV1" index="0" unique_id=440331080]
 material_override = SubResource("StandardMaterial3D_ynf5e")
 
-[node name="StaticBody3D" parent="Map/PaintingV1" index="1" unique_id=1452427087]
+[node name="StaticBody3D" parent="Map/PaintingV1" index="1" unique_id=1475750472]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV1/StaticBody3D" index="1" unique_id=359699140]
@@ -901,14 +899,14 @@ He is considered one of the most influential figures in Western and Christian hi
 
 By Lucas Cranach the Elder"
 
-[node name="PaintingV2" parent="Map" index="11" unique_id=320018805]
+[node name="PaintingV2" parent="Map" index="10" unique_id=1251401488]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.4, 6, 9.66648)
 visible = false
 
-[node name="PaintingV2Tex" parent="Map/PaintingV2" index="0" unique_id=1660403550]
+[node name="PaintingV2Tex" parent="Map/PaintingV2" index="0" unique_id=903058382]
 material_override = SubResource("StandardMaterial3D_fdnlq")
 
-[node name="StaticBody3D" parent="Map/PaintingV2" index="1" unique_id=161198375]
+[node name="StaticBody3D" parent="Map/PaintingV2" index="1" unique_id=46192704]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV2/StaticBody3D" index="1" unique_id=1907569302]
@@ -919,13 +917,13 @@ script = ExtResource("9_6iyac")
 title = "Portraits of Luther's parents, Hans and Margarethe Luther"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV3" parent="Map" index="12" unique_id=1106964214]
+[node name="PaintingV3" parent="Map" index="11" unique_id=1981925104]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.398512, 2.3000002, 9.644378)
 
-[node name="PaintingV2Tex_001" parent="Map/PaintingV3" index="0" unique_id=1192111361]
+[node name="PaintingV2Tex_001" parent="Map/PaintingV3" index="0" unique_id=999164646]
 material_override = SubResource("StandardMaterial3D_jkdf5")
 
-[node name="StaticBody3D" parent="Map/PaintingV3" index="1" unique_id=2128122100]
+[node name="StaticBody3D" parent="Map/PaintingV3" index="1" unique_id=1280448384]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV3/StaticBody3D" index="1" unique_id=1016941574]
@@ -936,13 +934,13 @@ script = ExtResource("9_6iyac")
 title = "Portraits of Luther's parents, Hans and Margarethe Luther"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV4" parent="Map" index="13" unique_id=1618566068]
+[node name="PaintingV4" parent="Map" index="12" unique_id=1710453392]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.6940012, 2.8999999, 9.7)
 
-[node name="PaintingV4Tex" parent="Map/PaintingV4" index="0" unique_id=458471105]
+[node name="PaintingV4Tex" parent="Map/PaintingV4" index="0" unique_id=149588718]
 material_override = SubResource("StandardMaterial3D_wsu2k")
 
-[node name="StaticBody3D" parent="Map/PaintingV4" index="1" unique_id=21508831]
+[node name="StaticBody3D" parent="Map/PaintingV4" index="1" unique_id=1050198515]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV4/StaticBody3D" index="1" unique_id=1696638112]
@@ -953,13 +951,13 @@ script = ExtResource("9_6iyac")
 title = "Luther disguised as \"Junker Jörg\" in 1521"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV5" parent="Map" index="14" unique_id=1249874727]
+[node name="PaintingV5" parent="Map" index="13" unique_id=214524021]
 transform = Transform3D(-4.371139e-08, -1, 0, 0, 0, -1, 1, -4.371139e-08, 0, 8.088678, 2, 9.699999)
 
-[node name="PaintingV5Tex" parent="Map/PaintingV5" index="0" unique_id=1148302537]
+[node name="PaintingV5Tex" parent="Map/PaintingV5" index="0" unique_id=1144697203]
 material_override = SubResource("StandardMaterial3D_k12tt")
 
-[node name="StaticBody3D" parent="Map/PaintingV5" index="1" unique_id=57699285]
+[node name="StaticBody3D" parent="Map/PaintingV5" index="1" unique_id=635147563]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV5/StaticBody3D" index="1" unique_id=1048701349]
@@ -973,18 +971,26 @@ He famously refused to recant unless convinced by Scripture, stating, \"Here I s
 
 By Anton von Werner"
 
-[node name="Post" parent="Map" index="15" unique_id=2115481062]
-transform = Transform3D(1.0392305, 0, 0.59999996, 0, 1.1999999, 0, -0.59999996, 0, 1.0392305, -8.978182, 2.1, 13.026311)
-visible = false
+[node name="PrintingPress" parent="Map" index="14" unique_id=570968789]
+transform = Transform3D(-1.0392303, 0, -0.60000014, 0, 1.1999999, 0, 0.60000014, 0, -1.0392303, -12.075, 1.0263805, 2.5)
 
-[node name="Table1" parent="Map" index="16" unique_id=655032002]
+[node name="InteractComp" type="Node" parent="Map/PrintingPress/StaticBody3D" parent_id_path=PackedInt32Array(430793934, 651568529) index="1" unique_id=2135662708]
+script = ExtResource("8_d1ilt")
+
+[node name="InspectableComp" type="Node" parent="Map/PrintingPress/StaticBody3D" parent_id_path=PackedInt32Array(430793934, 651568529) index="2" unique_id=1804320649]
+script = ExtResource("9_6iyac")
+title = "Printing Press"
+description = "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material."
+
+[node name="Table1" parent="Map" index="15" unique_id=785826579]
 transform = Transform3D(0.5500001, 0, -0.95262796, 0, 1.1, 0, 0.95262796, 0, 0.5500001, 1.2249999, 0, 2.6102886)
 
 [node name="LightmapGI" type="LightmapGI" parent="Map" unique_id=580338742]
+quality = 3
 supersampling = true
 bounces = 6
 directional = true
-generate_probes_subdiv = 3
+generate_probes_subdiv = 0
 light_data = ExtResource("6_21xkr")
 
 [node name="Floor_002" type="MeshInstance3D" parent="Map" unique_id=59274601]
@@ -1465,7 +1471,7 @@ By Titian"
 [node name="ThesesBoard" type="Node3D" parent="Map" unique_id=151123990]
 
 [node name="Table2" type="MeshInstance3D" parent="Map" unique_id=177959113]
-transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 17.8, 0, -8)
+transform = Transform3D(1.5, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 17.8, 0, -8)
 mesh = SubResource("ArrayMesh_byqf6")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Map/Table2" unique_id=588415669]
