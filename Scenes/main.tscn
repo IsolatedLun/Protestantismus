@@ -974,10 +974,13 @@ By Anton von Werner"
 [node name="PrintingPress" parent="Map" index="14" unique_id=570968789]
 transform = Transform3D(-1.0392303, 0, -0.60000014, 0, 1.1999999, 0, 0.60000014, 0, -1.0392303, -12.075, 1.0263805, 2.5)
 
-[node name="InteractComp" type="Node" parent="Map/PrintingPress/StaticBody3D" parent_id_path=PackedInt32Array(430793934, 651568529) index="1" unique_id=2135662708]
+[node name="StaticBody3D" parent="Map/PrintingPress" index="2" unique_id=651568529]
+collision_layer = 5
+
+[node name="InteractComp" type="Node" parent="Map/PrintingPress/StaticBody3D" index="1" unique_id=2135662708]
 script = ExtResource("8_d1ilt")
 
-[node name="InspectableComp" type="Node" parent="Map/PrintingPress/StaticBody3D" parent_id_path=PackedInt32Array(430793934, 651568529) index="2" unique_id=1804320649]
+[node name="InspectableComp" type="Node" parent="Map/PrintingPress/StaticBody3D" index="2" unique_id=1804320649]
 script = ExtResource("9_6iyac")
 title = "Printing Press"
 description = "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material."
