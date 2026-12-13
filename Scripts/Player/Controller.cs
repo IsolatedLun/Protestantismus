@@ -5,11 +5,15 @@ public partial class Controller : CharacterBody3D {
 
     [Export] float mouseSens = 0.16f;
     [Export] float walkSpeed = 3f;
+    [Export] float flightSpeed = 12f;
     [Export] float sprintSpeed = 6f;
+    [Export] float flightVerticalSpeed = 0.45f;
     [Export] float fallScale = 2.4f;
     [Export] float terminalVelocityY = -12f;
     [Export] Vector2 zoomBounds = new(30, 75);
     [Export] float zoomScale = 1.2f;
+
+    [Export] public bool CanFly = false;
 
     Marker3D nHead;
     Camera3D nCam;
@@ -67,7 +71,15 @@ public partial class Controller : CharacterBody3D {
             Consts.InputMap.Backward
         );
 
+        if(CanFly && Input.IsActionPressed(Consts.InputMap.FlyUp))
+            this.Position = this.Position with { Y = this.Position.Y + flightVerticalSpeed };
+        else if(CanFly && Input.IsActionPressed(Consts.InputMap.FlyDown))
+            this.Position = this.Position with { Y = this.Position.Y - flightVerticalSpeed };
+
         mCurrSpeed = (Input.IsActionPressed(Consts.InputMap.Sprint) ? sprintSpeed : walkSpeed) * inpt.Length();
+        if(!this.IsOnFloor())
+            mCurrSpeed += flightSpeed;
+
         Vector3 dir = (this.GlobalBasis * new Vector3(inpt.X, 0, inpt.Y)).Normalized() * mCurrSpeed;
         this.Velocity = new(dir.X, this.Velocity.Y, dir.Z);
     }

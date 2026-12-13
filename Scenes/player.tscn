@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bmp552i67j50x" path="res://Scripts/Player/Crosshair.cs" id="2_cvnsp"]
 [ext_resource type="Script" uid="uid://cpl5mt7kouf43" path="res://Scripts/Player/Lyrics.cs" id="4_fkybt"]
 [ext_resource type="Script" uid="uid://d2roru2j4i4y5" path="res://Scripts/Player/Inspector.cs" id="4_vgqql"]
+[ext_resource type="Script" uid="uid://dkcj106335w5i" path="res://Scripts/Player/FlightText.cs" id="6_x3wgy"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_f60y1"]
 
@@ -108,3 +109,22 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Placeholder Description"
 label_settings = SubResource("LabelSettings_vgqql")
+
+[node name="FlightText" type="MarginContainer" parent="UI" unique_id=994920063]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -75.0
+offset_right = 128.0
+grow_vertical = 0
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_bottom = 32
+script = ExtResource("6_x3wgy")
+
+[node name="Label" type="Label" parent="UI/FlightText" unique_id=857874652]
+layout_mode = 2
+text = "Space - Fly up
+Ctrl - Fly down
+T - Teleport back"
+label_settings = SubResource("LabelSettings_6t5aa")

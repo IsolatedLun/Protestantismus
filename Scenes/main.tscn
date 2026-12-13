@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://se4hjagwml71"]
 
 [ext_resource type="Texture2D" uid="uid://caqw7a33odid8" path="res://Assets/HDRI/EveningSkyHDRI005B_2K_HDR.exr" id="1_6bp64"]
+[ext_resource type="VideoStream" uid="uid://b1ld2gkcpgrim" path="res://Assets/Videos/output2.ogv" id="1_aa8k8"]
 [ext_resource type="PackedScene" uid="uid://b4sabgnuu1agt" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://ca6ipwivlk0j4" path="res://Assets/Map.blend" id="2_bo1nx"]
 [ext_resource type="Script" uid="uid://c3gqfyy473aqx" path="res://Scripts/Managers/TeleportManager.cs" id="3_r33sp"]
@@ -25,23 +26,24 @@
 [ext_resource type="Material" uid="uid://jkp82d500oxx" path="res://Assets/Materials/Floor2.tres" id="13_6vcvc"]
 [ext_resource type="Texture2D" uid="uid://nm8337skiaoa" path="res://Assets/Textures/Paintings/PaintingV4.png" id="15_3pmx8"]
 [ext_resource type="Texture2D" uid="uid://bao6348u364ld" path="res://Research/JohannSebastianBach/refs/Johann_Sebastian_Bach.jpg" id="15_pdsj5"]
-[ext_resource type="Texture2D" uid="uid://c6bql6jp867cj" path="res://Research/ThirtyYearsWar/refs/GustavusAtBattle.jpg" id="16_cbgmd"]
 [ext_resource type="Script" uid="uid://b3dbqa7o7cd7i" path="res://Scripts/Managers/AudioManager.cs" id="16_k12tt"]
 [ext_resource type="Texture2D" uid="uid://b8foljpxaonbj" path="res://Research/ThirtyYearsWar/refs/SackOfMagdeburg.jpg" id="19_1w6v2"]
-[ext_resource type="Texture2D" uid="uid://bv5upr5tmoyyo" path="res://Research/SaintPaulCathedral/Canaletto_-_St._Paul's_Cathedral_-_Google_Art_Project.jpg" id="19_neg2b"]
 [ext_resource type="Texture2D" uid="uid://b2rlgouvtcphv" path="res://Research/ThirtyYearsWar/refs/ThirdDefenstrationOfPrague.jpg" id="20_1w6v2"]
 [ext_resource type="Texture2D" uid="uid://dmll2kgl1fg8n" path="res://Assets/Textures/Table1.png" id="20_pdsj5"]
 [ext_resource type="Script" uid="uid://bkn4dq8wccpnw" path="res://Scripts/Components/TeleportComp.cs" id="21_hdf80"]
+[ext_resource type="Texture2D" uid="uid://b7thy5gh24r5h" path="res://Research/1920px-Canaletto_-_St._Paul's_Cathedral_-_Google_Art_Project.jpg" id="24_aa8k8"]
 [ext_resource type="Texture2D" uid="uid://bklmjcn5dt5x5" path="res://Research/Deutschland_im_XVI._Jahrhundert_(Putzger).png" id="24_jwpg7"]
 [ext_resource type="Texture2D" uid="uid://c4nmsp3qhrdwr" path="res://Research/Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).png" id="25_k2e45"]
 [ext_resource type="Texture2D" uid="uid://by21qjftcav8a" path="res://Research/ThirtyYearsWar/refs/The_Battle_of_White_Mountain_(by_Peter_Snayers)(1).jpg" id="25_kltya"]
 [ext_resource type="Texture2D" uid="uid://bccyl1di16o2y" path="res://Research/Swearing-Oath-Ratification-copper-oil-Treaty-of-1648-4245951075.jpg" id="25_o1aky"]
+[ext_resource type="Texture2D" uid="uid://b8l8dim2yfaqv" path="res://Research/ThirtyYearsWar/refs/3840px-29a_Gustave_Adolphe_à_la_bataille_de_Breitenfeld,_1632.jpg" id="26_aa8k8"]
 [ext_resource type="Texture2D" uid="uid://b75sjvhjkf6o0" path="res://Research/ThirtyYearsWar/refs/Johann_Tserclaes_count_of_Tilly.jpg" id="31_e08e2"]
 [ext_resource type="Texture2D" uid="uid://3qo32rwgr1cx" path="res://Research/ThirtyYearsWar/refs/lossy-page1-1920px-Gottfried_Henrich_von_Pappenheim-Treuchtlingen,_1594-1632_-_Nationalmuseum_-_15460.tif.jpg" id="32_neg2b"]
 [ext_resource type="PackedScene" uid="uid://c1vpdwwgsw05g" path="res://Assets/Models/st_pauls_cathedral.glb" id="33_e08e2"]
 [ext_resource type="Texture2D" uid="uid://degnbwch8rce6" path="res://Research/1920px-Lucas_Cranach_d.Ä._-_Friedrich_III._von_Sachsen,_genannt_der_Weise_(Liechtenstein_Collection).jpg" id="37_8cuat"]
-[ext_resource type="Texture2D" uid="uid://cmcn2xqs4ouea" path="res://Research/Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de'_rossi_e_giulio_de'_medici,_1518,_03.jpg" id="37_536cc"]
 [ext_resource type="Texture2D" uid="uid://cxl1b0n2pd7pe" path="res://Research/Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg" id="38_aqgau"]
+[ext_resource type="Script" uid="uid://d4cntl465i2hi" path="res://Scripts/Components/TvComp.cs" id="42_aa8k8"]
+[ext_resource type="Texture2D" uid="uid://roi14nwo7arx" path="res://Research/1920px-Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de'_rossi_e_giulio_de'_medici,_1518,_03.jpg" id="42_kqrg6"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_21xkr"]
 panorama = ExtResource("1_6bp64")
@@ -56,7 +58,6 @@ sky = SubResource("Sky_lf6yk")
 ambient_light_source = 3
 reflected_light_source = 2
 tonemap_mode = 3
-ssao_enabled = true
 glow_enabled = true
 glow_intensity = 0.1
 glow_strength = 0.2
@@ -77,6 +78,59 @@ albedo_texture = ExtResource("9_hptm8")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k12tt"]
 albedo_texture = ExtResource("10_d1ilt")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_kwxat"]
+viewport_path = NodePath("../SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aa8k8"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_kwxat")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d6u1q"]
+resource_name = "Material.009"
+cull_mode = 2
+albedo_texture = ExtResource("20_pdsj5")
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_78tnt"]
+_surfaces = [{
+"aabb": AABB(-1, -0.15999997, -1, 2, 1.1919999, 2),
+"format": 34359742465,
+"index_count": 180,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIABQADAAAABQACAAYAAgAHAAYABAAHAAIACAAFAAYACAAGAAcAAwAJAAQACgAFAAgACgAIAAcABQALAAMACwAFAAoAAwALAAkACQAMAAQACQALAAwADQAEAAwABwAEAA0ACwANAAwACgAHAA4ABwANAA4ACwAKAA8ACwAPAA0ADwAKAA4ADwAOAA0AEAARABIAEAATABEAFAAQABIAEwAVABEAFAASABYAEwAXABUAFwAUABYAFwAWABUAGAAZABoAGgAZABsAGAAcABkAGgAbAB0AHgAcABgAHQAbAB8AHgAfABwAHQAfAB4AIAAhACIAIgAhACMAIAAkACEAIgAjACUAJgAkACAAJQAjACcAJgAnACQAJQAnACYAKAApACoAKAArACkALAAoACoAKwAtACkALAAqAC4AKwAvAC0ALwAsAC4ALwAuAC0A"),
+"lods": [0.5777508, PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIABQADAAAABQACAAYAAgAHAAYABAAHAAIACAAFAAYACAAGAAcAAwAJAAQACgAFAAgACgAIAAcABQALAAMACwAFAAoAAwALAAkACQAMAAQACQALAAwADQAEAAwABwAEAA0ACwANAAwACgAHAA4ABwANAA4ACwAKAA8ACwAPAA0ADwAKAA4ADwAOAA0A")],
+"name": "Material.009",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("AAAAANnOdz8AAIC/8wQ1P5MYhD/zBDW/AAAAAJMYhD8AAIC/8wQ1P9nOdz/zBDW/AACAP5MYhD8AAACA8wQ1v9nOdz/zBDW/8wQ1v5MYhD/zBDW/AACAv5MYhD8AAACAAACAv9nOdz8AAACAAACAP9nOdz8AAACA8wQ1v9nOdz/zBDU/8wQ1P9nOdz/zBDU/8wQ1P5MYhD/zBDU/AAAAAJMYhD8AAIA/8wQ1v5MYhD/zBDU/AAAAANnOdz8AAIA/Cq4HvwjXI74FhSu/I1wPv9nOdz+p9Si/I1wPv9nOdz9XPQq/Cq4HvwjXI74u4Tq/wqPwvgjXI74FhSu/o0fhvtnOdz+p9Si/o0fhvtnOdz9XPQq/wqPwvgjXI74u4Tq/Cq4HPwjXI74FhSu/JFwPP9nOdz+p9Si/Cq4HPwjXI74u4Tq/pEfhPtnOdz+p9Si/JFwPP9nOdz9XPQq/wqPwPgjXI74u4Tq/wqPwPgjXI74FhSu/pEfhPtnOdz9XPQq/Cq4HvwjXI74GhSs/I1wPv9nOdz+o9Sg/Cq4HvwjXI74u4To/o0fhvtnOdz+o9Sg/I1wPv9nOdz9YPQo/wqPwvgjXI74u4To/wqPwvgjXI74GhSs/o0fhvtnOdz9YPQo/Cq4HPwjXI74GhSs/JFwPP9nOdz+o9Sg/JFwPP9nOdz9YPQo/Cq4HPwjXI74u4To/wqPwPgjXI74GhSs/pEfhPtnOdz+o9Sg/pEfhPtnOdz9YPQo/wqPwPgjXI74u4To/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_uidff"]
+resource_name = "Map_Cylinder_001"
+lightmap_size_hint = Vector2i(38, 38)
+_surfaces = [{
+"aabb": AABB(-1, -0.15999997, -1, 2, 1.1919999, 2),
+"attribute_data": PackedByteArray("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"),
+"format": 34359742519,
+"index_count": 180,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAGQAbABwAGwAYAB0AHQAYAB4AGwAdAB8AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkAKQArACwAKwAoAC0ALQAoAC4AKwAtAC8AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVABXAFUAWABZAFoAWABbAFkAXABdAF4AXABfAF0AYABhAGIAYABjAGEAZABlAGYAZABnAGUAaABpAGoAaABrAGkAbABtAG4AbABvAG0A"),
+"lods": [0.5777508, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAGQAbABwAGwAYAB0AHQAYAB4AGwAdAB8AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkAKQArACwAKwAoAC0ALQAoAC4AKwAtAC8A")],
+"material": SubResource("StandardMaterial3D_d6u1q"),
+"name": "Material.009",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 112,
+"vertex_data": PackedByteArray("AAAAANnOdz8AAIC/8wQ1P5MYhD/zBDW/AAAAAJMYhD8AAIC/8wQ1P9nOdz/zBDW/8wQ1P9nOdz/zBDW/AACAP5MYhD8AAACA8wQ1P5MYhD/zBDW/AACAP9nOdz8AAACAAACAP9nOdz8AAACA8wQ1P5MYhD/zBDU/AACAP5MYhD8AAACA8wQ1P9nOdz/zBDU/8wQ1P9nOdz/zBDU/AAAAAJMYhD8AAIA/8wQ1P5MYhD/zBDU/AAAAANnOdz8AAIA/AAAAANnOdz8AAIA/8wQ1v5MYhD/zBDU/AAAAAJMYhD8AAIA/8wQ1v9nOdz/zBDU/8wQ1v9nOdz/zBDU/AACAv5MYhD8AAACA8wQ1v5MYhD/zBDU/AACAv9nOdz8AAACAAACAP5MYhD8AAACAAAAAAJMYhD8AAIC/8wQ1P5MYhD/zBDW/AACAv5MYhD8AAACA8wQ1v5MYhD/zBDW/AAAAAJMYhD8AAIA/8wQ1P5MYhD/zBDU/8wQ1v5MYhD/zBDU/AACAv9nOdz8AAACA8wQ1v5MYhD/zBDW/AACAv5MYhD8AAACA8wQ1v9nOdz/zBDW/8wQ1v9nOdz/zBDW/AAAAAJMYhD8AAIC/8wQ1v5MYhD/zBDW/AAAAANnOdz8AAIC/8wQ1v9nOdz/zBDW/8wQ1P9nOdz/zBDW/AAAAANnOdz8AAIC/8wQ1P9nOdz/zBDU/AACAP9nOdz8AAACA8wQ1v9nOdz/zBDU/AACAv9nOdz8AAACAAAAAANnOdz8AAIA/Cq4HvwjXI74FhSu/I1wPv9nOdz+p9Si/I1wPv9nOdz9XPQq/Cq4HvwjXI74u4Tq/Cq4HvwjXI74u4Tq/o0fhvtnOdz+p9Si/I1wPv9nOdz+p9Si/wqPwvgjXI74u4Tq/wqPwvgjXI74u4Tq/o0fhvtnOdz9XPQq/o0fhvtnOdz+p9Si/wqPwvgjXI74FhSu/wqPwvgjXI74FhSu/I1wPv9nOdz9XPQq/o0fhvtnOdz9XPQq/Cq4HvwjXI74FhSu/Cq4HPwjXI74FhSu/JFwPP9nOdz+p9Si/Cq4HPwjXI74u4Tq/JFwPP9nOdz9XPQq/Cq4HPwjXI74u4Tq/pEfhPtnOdz+p9Si/wqPwPgjXI74u4Tq/JFwPP9nOdz+p9Si/wqPwPgjXI74u4Tq/pEfhPtnOdz9XPQq/wqPwPgjXI74FhSu/pEfhPtnOdz+p9Si/wqPwPgjXI74FhSu/JFwPP9nOdz9XPQq/Cq4HPwjXI74FhSu/pEfhPtnOdz9XPQq/Cq4HvwjXI74GhSs/I1wPv9nOdz+o9Sg/Cq4HvwjXI74u4To/I1wPv9nOdz9YPQo/Cq4HvwjXI74u4To/o0fhvtnOdz+o9Sg/wqPwvgjXI74u4To/I1wPv9nOdz+o9Sg/wqPwvgjXI74u4To/o0fhvtnOdz9YPQo/wqPwvgjXI74GhSs/o0fhvtnOdz+o9Sg/wqPwvgjXI74GhSs/I1wPv9nOdz9YPQo/Cq4HvwjXI74GhSs/o0fhvtnOdz9YPQo/Cq4HPwjXI74GhSs/JFwPP9nOdz+o9Sg/JFwPP9nOdz9YPQo/Cq4HPwjXI74u4To/Cq4HPwjXI74u4To/pEfhPtnOdz+o9Sg/JFwPP9nOdz+o9Sg/wqPwPgjXI74u4To/wqPwPgjXI74u4To/pEfhPtnOdz9YPQo/pEfhPtnOdz+o9Sg/wqPwPgjXI74GhSs/wqPwPgjXI74GhSs/JFwPP9nOdz9YPQo/pEfhPtnOdz9YPQo/Cq4HPwjXI74GhSs///+B2gAAQC3//4HaAABALf//gdoAAEAt//+B2gAAQC3//32lfaX/v///faV9pf+///99pX2l/7///32lfaX/v4Ha/3+BWv+/gdr/f4Fa/7+B2v9/gVr/v4Ha/3+BWv+/faX/f30l/799pf9/fSX/v32l/399Jf+/faX/f30l/7+BWv9/AAC+0oFa/38AAL7SgVr/fwAAvtKBWv9/AAC+0n0l/399pf8/fSX/f32l/z99Jf9/faX/P30l/399pf8//3///////7//f///////v/9///////+//3///////7//f///////v/9///////+//3///////7//f///////vwAAfaWBWv8/AAB9pYFa/z8AAH2lgVr/PwAAfaWBWv8/AACB2n0l/z8AAIHafSX/PwAAgdp9Jf8/AACB2n0l/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/UQOufP//AABRA658//8AAFEDrnz//wAAUQOufP//AACF+P//////P4X4//////8/hfj//////z+F+P//////P638rnz/////rfyufP////+t/K58/////638rnz//////3/Fcv///7//f8Vy////v/9/xXL///+//3/Fcv///7+t/K58/////638rnz/////rfyufP////+t/K58/////4X4//////8/hfj//////z+F+P//////P4X4//////8/UQOufP//AABRA658//8AAFEDrnz//wAAUQOufP//AAD/f8Vy////v/9/xXL///+//3/Fcv///7//f8Vy////v1EDrnz//wAAUQOufP//AABRA658//8AAFEDrnz//wAA/395h////7//f3mH////v/9/eYf///+//395h////7+t/K58/////638rnz/////rfyufP////+t/K58/////8TyAAD///8/xPIAAP///z/E8gAA////P8TyAAD///8/rfyufP////+t/K58/////638rnz/////rfyufP//////f3mH////v/9/eYf///+//395h////7//f3mH////v1EDrnz//wAAUQOufP//AABRA658//8AAFEDrnz//wAAxPIAAP///z/E8gAA////P8TyAAD///8/xPIAAP///z8=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_78tnt")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_36pet"]
+data = PackedVector3Array(0, 0.968, -1, 0.70710677, 1.032, -0.70710677, 0, 1.032, -1, 0, 0.968, -1, 0.70710677, 0.968, -0.70710677, 0.70710677, 1.032, -0.70710677, 0.70710677, 0.968, -0.70710677, 1, 1.032, 0, 0.70710677, 1.032, -0.70710677, 0.70710677, 0.968, -0.70710677, 1, 0.968, 0, 1, 1.032, 0, 1, 0.968, 0, 0.70710677, 1.032, 0.70710677, 1, 1.032, 0, 1, 0.968, 0, 0.70710677, 0.968, 0.70710677, 0.70710677, 1.032, 0.70710677, 0.70710677, 0.968, 0.70710677, 0, 1.032, 1, 0.70710677, 1.032, 0.70710677, 0.70710677, 0.968, 0.70710677, 0, 0.968, 1, 0, 1.032, 1, 0, 0.968, 1, -0.70710677, 1.032, 0.70710677, 0, 1.032, 1, 0, 0.968, 1, -0.70710677, 0.968, 0.70710677, -0.70710677, 1.032, 0.70710677, -0.70710677, 0.968, 0.70710677, -1, 1.032, 0, -0.70710677, 1.032, 0.70710677, -0.70710677, 0.968, 0.70710677, -1, 0.968, 0, -1, 1.032, 0, 1, 1.032, 0, 0, 1.032, -1, 0.70710677, 1.032, -0.70710677, 0, 1.032, -1, -1, 1.032, 0, -0.70710677, 1.032, -0.70710677, -1, 1.032, 0, 0, 1.032, 1, -0.70710677, 1.032, 0.70710677, 0, 1.032, 1, 1, 1.032, 0, 0.70710677, 1.032, 0.70710677, 1, 1.032, 0, -1, 1.032, 0, 0, 1.032, -1, -1, 1.032, 0, 1, 1.032, 0, 0, 1.032, 1, -1, 0.968, 0, -0.70710677, 1.032, -0.70710677, -1, 1.032, 0, -1, 0.968, 0, -0.70710677, 0.968, -0.70710677, -0.70710677, 1.032, -0.70710677, -0.70710677, 0.968, -0.70710677, 0, 1.032, -1, -0.70710677, 1.032, -0.70710677, -0.70710677, 0.968, -0.70710677, 0, 0.968, -1, 0, 1.032, -1, -0.70710677, 0.968, -0.70710677, 0.70710677, 0.968, -0.70710677, 0, 0.968, -1, 0.70710677, 0.968, -0.70710677, 0.70710677, 0.968, 0.70710677, 1, 0.968, 0, 0.70710677, 0.968, 0.70710677, -0.70710677, 0.968, 0.70710677, 0, 0.968, 1, -0.70710677, 0.968, 0.70710677, -0.70710677, 0.968, -0.70710677, -1, 0.968, 0, -0.70710677, 0.968, -0.70710677, 0.70710677, 0.968, 0.70710677, 0.70710677, 0.968, -0.70710677, 0.70710677, 0.968, 0.70710677, -0.70710677, 0.968, -0.70710677, -0.70710677, 0.968, 0.70710677, -0.5299994, -0.15999997, -0.66999847, -0.55999964, 0.968, -0.6599985, -0.55999964, 0.968, -0.5399985, -0.5299994, -0.15999997, -0.66999847, -0.5299994, -0.15999997, -0.72999847, -0.55999964, 0.968, -0.6599985, -0.5299994, -0.15999997, -0.72999847, -0.43999967, 0.968, -0.6599985, -0.55999964, 0.968, -0.6599985, -0.5299994, -0.15999997, -0.72999847, -0.46999937, -0.15999997, -0.72999847, -0.43999967, 0.968, -0.6599985, -0.46999937, -0.15999997, -0.72999847, -0.43999967, 0.968, -0.5399985, -0.43999967, 0.968, -0.6599985, -0.46999937, -0.15999997, -0.72999847, -0.46999937, -0.15999997, -0.66999847, -0.43999967, 0.968, -0.5399985, -0.46999937, -0.15999997, -0.66999847, -0.55999964, 0.968, -0.5399985, -0.43999967, 0.968, -0.5399985, -0.46999937, -0.15999997, -0.66999847, -0.5299994, -0.15999997, -0.66999847, -0.55999964, 0.968, -0.5399985, 0.5299994, -0.15999997, -0.66999847, 0.5599997, 0.968, -0.6599985, 0.5299994, -0.15999997, -0.72999847, 0.5299994, -0.15999997, -0.66999847, 0.5599997, 0.968, -0.5399985, 0.5599997, 0.968, -0.6599985, 0.5299994, -0.15999997, -0.72999847, 0.4399997, 0.968, -0.6599985, 0.46999937, -0.15999997, -0.72999847, 0.5299994, -0.15999997, -0.72999847, 0.5599997, 0.968, -0.6599985, 0.4399997, 0.968, -0.6599985, 0.46999937, -0.15999997, -0.72999847, 0.4399997, 0.968, -0.5399985, 0.46999937, -0.15999997, -0.66999847, 0.46999937, -0.15999997, -0.72999847, 0.4399997, 0.968, -0.6599985, 0.4399997, 0.968, -0.5399985, 0.46999937, -0.15999997, -0.66999847, 0.5599997, 0.968, -0.5399985, 0.5299994, -0.15999997, -0.66999847, 0.46999937, -0.15999997, -0.66999847, 0.4399997, 0.968, -0.5399985, 0.5599997, 0.968, -0.5399985, -0.5299994, -0.15999997, 0.6699985, -0.55999964, 0.968, 0.6599984, -0.5299994, -0.15999997, 0.72999847, -0.5299994, -0.15999997, 0.6699985, -0.55999964, 0.968, 0.53999853, -0.55999964, 0.968, 0.6599984, -0.5299994, -0.15999997, 0.72999847, -0.43999967, 0.968, 0.6599984, -0.46999937, -0.15999997, 0.72999847, -0.5299994, -0.15999997, 0.72999847, -0.55999964, 0.968, 0.6599984, -0.43999967, 0.968, 0.6599984, -0.46999937, -0.15999997, 0.72999847, -0.43999967, 0.968, 0.53999853, -0.46999937, -0.15999997, 0.6699985, -0.46999937, -0.15999997, 0.72999847, -0.43999967, 0.968, 0.6599984, -0.43999967, 0.968, 0.53999853, -0.46999937, -0.15999997, 0.6699985, -0.55999964, 0.968, 0.53999853, -0.5299994, -0.15999997, 0.6699985, -0.46999937, -0.15999997, 0.6699985, -0.43999967, 0.968, 0.53999853, -0.55999964, 0.968, 0.53999853, 0.5299994, -0.15999997, 0.6699985, 0.5599997, 0.968, 0.6599984, 0.5599997, 0.968, 0.53999853, 0.5299994, -0.15999997, 0.6699985, 0.5299994, -0.15999997, 0.72999847, 0.5599997, 0.968, 0.6599984, 0.5299994, -0.15999997, 0.72999847, 0.4399997, 0.968, 0.6599984, 0.5599997, 0.968, 0.6599984, 0.5299994, -0.15999997, 0.72999847, 0.46999937, -0.15999997, 0.72999847, 0.4399997, 0.968, 0.6599984, 0.46999937, -0.15999997, 0.72999847, 0.4399997, 0.968, 0.53999853, 0.4399997, 0.968, 0.6599984, 0.46999937, -0.15999997, 0.72999847, 0.46999937, -0.15999997, 0.6699985, 0.4399997, 0.968, 0.53999853, 0.46999937, -0.15999997, 0.6699985, 0.5599997, 0.968, 0.53999853, 0.4399997, 0.968, 0.53999853, 0.46999937, -0.15999997, 0.6699985, 0.5299994, -0.15999997, 0.6699985, 0.5599997, 0.968, 0.53999853)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a113y"]
 
@@ -170,8 +224,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ykctf")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hdf80"]
-albedo_texture = ExtResource("19_neg2b")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kqrg6"]
+albedo_texture = ExtResource("24_aa8k8")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2sak2"]
 
@@ -266,8 +320,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_p8g43")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ueoa1"]
-albedo_texture = ExtResource("16_cbgmd")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s8vy0"]
+albedo_texture = ExtResource("26_aa8k8")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mm6w"]
 
@@ -614,8 +668,8 @@ points = PackedVector3Array(0.08517328, 1.5, 1, 0.08517328, 1.5, -1, -0.11482677
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o1aky"]
 albedo_texture = ExtResource("37_8cuat")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aqgau"]
-albedo_texture = ExtResource("37_536cc")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwwfm"]
+albedo_texture = ExtResource("42_kqrg6")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8cuat"]
 albedo_texture = ExtResource("38_aqgau")
@@ -685,6 +739,34 @@ data = PackedVector3Array(0, 0.968, -1, 0.70710677, 1.032, -0.70710677, 0, 1.032
 
 [node name="Main" type="Node3D" unique_id=465683224]
 
+[node name="SubViewport" type="SubViewport" parent="." unique_id=577412691]
+gui_disable_input = true
+size = Vector2i(1920, 1080)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=624455039]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("1_aa8k8")
+
+[node name="Label3D" type="Label3D" parent="SubViewport" unique_id=450990460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2, 0)
+pixel_size = 0.0025
+billboard = 1
+text = "Controls
+W A S D - Move
+E - Interact
+Mouse Scroll - Zoom
+Middle Mouse - Reset zoom
+P - Pause music
+Space - Fly up
+Ctrl - Fly down
+T - Teleport back"
+font_size = 64
+line_spacing = 8.0
+
 [node name="Envr" type="Node3D" parent="." unique_id=1714801742]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Envr" unique_id=2004294524]
@@ -692,6 +774,7 @@ environment = SubResource("Environment_ipobp")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Envr" unique_id=883755917]
 transform = Transform3D(0.99999994, 0, 0, 0, -4.3711385e-08, 1, 0, -0.99999994, -4.371139e-08, 0, 0, 0)
+light_bake_mode = 1
 shadow_enabled = true
 
 [node name="InteractComp" type="Node" parent="." unique_id=379706278]
@@ -719,10 +802,10 @@ sprintSpeed = 8.0
 
 [node name="Map" parent="." unique_id=430793934 instance=ExtResource("2_bo1nx")]
 
-[node name="Cassette" parent="Map" index="0" unique_id=705715047]
+[node name="Cassette" parent="Map" index="0" unique_id=1986538709]
 transform = Transform3D(7.934714e-08, -0.60621774, -0.34999996, -0.70000005, -3.059798e-08, -1.0569707e-07, 7.6237356e-08, 0.34999996, -0.60621774, 2.024738, 1.1653852, 2.3996243)
 
-[node name="StaticBody3D" parent="Map/Cassette" index="0" unique_id=1612692457]
+[node name="StaticBody3D" parent="Map/Cassette" index="0" unique_id=1882551072]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/Cassette/StaticBody3D" index="1" unique_id=474024117]
@@ -763,10 +846,10 @@ Let goods and kindred go, this mortal life also;
 The body they may kill: God’s truth abideth still,
 His kingdom is forever."
 
-[node name="ChurchDoor" parent="Map" index="1" unique_id=1191260185]
+[node name="ChurchDoor" parent="Map" index="1" unique_id=1695480467]
 transform = Transform3D(-4.54262e-08, -1.0392305, 0.59999996, 1.1999999, -5.245366e-08, 0, 2.622683e-08, 0.59999996, 1.0392305, -2.0976515, 0, 7.796605)
 
-[node name="StaticBody3D" parent="Map/ChurchDoor" index="0" unique_id=295255232]
+[node name="StaticBody3D" parent="Map/ChurchDoor" index="0" unique_id=525091165]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/ChurchDoor/StaticBody3D" index="1" unique_id=205658711]
@@ -776,20 +859,20 @@ script = ExtResource("8_d1ilt")
 script = ExtResource("9_6iyac")
 title = "95 Theses"
 description = "Martin Luther wrote the 95 Theses in 1517 to spark debate about the sale of indulgence.
-People were told could reduce punishment for sin. He argued that forgiveness and genuine repentance couldn’t simply be bought. 
+People were told they could reduce punishment for sin. He argued that forgiveness and genuine repentance couldn’t simply be bought. 
 He initially wanted reform within the Catholic Church, not a break from it."
 
-[node name="Cross" parent="Map" index="2" unique_id=381894430]
+[node name="Cross" parent="Map" index="2" unique_id=818534284]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.1, 3.6176472, 0)
 
-[node name="Divider" parent="Map" index="3" unique_id=470408989]
+[node name="Divider" parent="Map" index="3" unique_id=2125166908]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1, 0)
 material_override = ExtResource("13_6vcvc")
 
-[node name="Floor_001" parent="Map" index="4" unique_id=1760243361]
+[node name="Floor_001" parent="Map" index="4" unique_id=680647512]
 material_override = ExtResource("9_6vcvc")
 
-[node name="HallwayLights" type="Node3D" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="0" unique_id=726134480]
+[node name="HallwayLights" type="Node3D" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="0" unique_id=726134480]
 
 [node name="Start" type="AreaLight3D" parent="Map/Hallway/HallwayLights" unique_id=163305040]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 14, 10, 0)
@@ -833,36 +916,36 @@ light_energy = 16.0
 shadow_enabled = true
 area_range = 13.625
 
-[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="1" unique_id=2034451089]
+[node name="Floor" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="1" unique_id=1274531396]
 material_override = ExtResource("11_ueoa1")
 
-[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1563785386) index="0" unique_id=1091202908]
+[node name="SepSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1172214891) index="0" unique_id=1831579257]
 material_override = ExtResource("12_7k868")
 
-[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1563785386) index="3" unique_id=556135824]
+[node name="SepUpperSocket" parent="Map/Hallway/HallwaySep" parent_id_path=PackedInt32Array(430793934, 1172214891) index="3" unique_id=1986284433]
 material_override = ExtResource("12_7k868")
 
-[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="3" unique_id=1596734782]
+[node name="Roof" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="3" unique_id=865289012]
 material_override = ExtResource("9_6vcvc")
 
-[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="4" unique_id=560823335]
+[node name="RoofCeiling" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="4" unique_id=440867651]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 13.520226, 0.06430325)
 material_override = ExtResource("5_kry3j")
 
-[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="5" unique_id=1577865018]
+[node name="Socket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="5" unique_id=1831941204]
 material_override = ExtResource("12_7k868")
 
-[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="6" unique_id=2014633789]
+[node name="UpperSocket" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="6" unique_id=1530060893]
 material_override = ExtResource("12_7k868")
 
-[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1358312588) index="7" unique_id=1734649078]
+[node name="Wall" parent="Map/Hallway" parent_id_path=PackedInt32Array(430793934, 1453566339) index="7" unique_id=970259496]
 material_override = ExtResource("13_6vcvc")
 cast_shadow = 0
 
-[node name="LutherBible" parent="Map" index="6" unique_id=418835999]
+[node name="LutherBible" parent="Map" index="6" unique_id=2133894648]
 transform = Transform3D(1.8545173e-08, -0.42426413, 0.424264, -0.6000001, -2.6226838e-08, -4.5576717e-15, 1.8545173e-08, -0.424264, -0.42426413, 1.9252132, 1.2679864, 3.3374932)
 
-[node name="StaticBody3D" parent="Map/LutherBible" index="0" unique_id=62201778]
+[node name="StaticBody3D" parent="Map/LutherBible" index="0" unique_id=1584981435]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/LutherBible/StaticBody3D" index="1" unique_id=1021968651]
@@ -873,19 +956,19 @@ script = ExtResource("9_6iyac")
 title = "Martin Luther's 1534 Bible"
 description = ""
 
-[node name="NinetyFiveThesis1" parent="Map" index="7" unique_id=241169778]
+[node name="NinetyFiveThesis1" parent="Map" index="7" unique_id=467245252]
 transform = Transform3D(3.028414e-08, -0.6928204, -0.39999986, -0.8, -3.4969112e-08, 1.4210855e-15, -1.748455e-08, 0.39999986, -0.6928204, -1.5936127, 2.6029735, 8.459618)
 
-[node name="NinetyFiveThesis2" parent="Map" index="8" unique_id=1494750032]
+[node name="NinetyFiveThesis2" parent="Map" index="8" unique_id=594184005]
 transform = Transform3D(3.028414e-08, -0.6928204, -0.39999986, -0.8, -3.4969112e-08, 1.4210855e-15, -1.748455e-08, 0.39999986, -0.6928204, -2.0334058, 2.6029737, 7.703431)
 
-[node name="PaintingV1" parent="Map" index="9" unique_id=1772063438]
+[node name="PaintingV1" parent="Map" index="9" unique_id=1351661349]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16, 2.8, 9.7)
 
-[node name="PaintingV1Tex" parent="Map/PaintingV1" index="0" unique_id=440331080]
+[node name="PaintingV1Tex" parent="Map/PaintingV1" index="0" unique_id=1133150408]
 material_override = SubResource("StandardMaterial3D_ynf5e")
 
-[node name="StaticBody3D" parent="Map/PaintingV1" index="1" unique_id=1475750472]
+[node name="StaticBody3D" parent="Map/PaintingV1" index="1" unique_id=1499895112]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV1/StaticBody3D" index="1" unique_id=359699140]
@@ -899,14 +982,14 @@ He is considered one of the most influential figures in Western and Christian hi
 
 By Lucas Cranach the Elder"
 
-[node name="PaintingV2" parent="Map" index="10" unique_id=1251401488]
+[node name="PaintingV2" parent="Map" index="10" unique_id=1362041167]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.4, 6, 9.66648)
 visible = false
 
-[node name="PaintingV2Tex" parent="Map/PaintingV2" index="0" unique_id=903058382]
+[node name="PaintingV2Tex" parent="Map/PaintingV2" index="0" unique_id=157322903]
 material_override = SubResource("StandardMaterial3D_fdnlq")
 
-[node name="StaticBody3D" parent="Map/PaintingV2" index="1" unique_id=46192704]
+[node name="StaticBody3D" parent="Map/PaintingV2" index="1" unique_id=1828622882]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV2/StaticBody3D" index="1" unique_id=1907569302]
@@ -917,13 +1000,13 @@ script = ExtResource("9_6iyac")
 title = "Portraits of Luther's parents, Hans and Margarethe Luther"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV3" parent="Map" index="11" unique_id=1981925104]
+[node name="PaintingV3" parent="Map" index="11" unique_id=640880044]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.398512, 2.3000002, 9.644378)
 
-[node name="PaintingV2Tex_001" parent="Map/PaintingV3" index="0" unique_id=999164646]
+[node name="PaintingV2Tex_001" parent="Map/PaintingV3" index="0" unique_id=942370898]
 material_override = SubResource("StandardMaterial3D_jkdf5")
 
-[node name="StaticBody3D" parent="Map/PaintingV3" index="1" unique_id=1280448384]
+[node name="StaticBody3D" parent="Map/PaintingV3" index="1" unique_id=497566601]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV3/StaticBody3D" index="1" unique_id=1016941574]
@@ -934,13 +1017,13 @@ script = ExtResource("9_6iyac")
 title = "Portraits of Luther's parents, Hans and Margarethe Luther"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV4" parent="Map" index="12" unique_id=1710453392]
+[node name="PaintingV4" parent="Map" index="12" unique_id=1569981596]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.6940012, 2.8999999, 9.7)
 
-[node name="PaintingV4Tex" parent="Map/PaintingV4" index="0" unique_id=149588718]
+[node name="PaintingV4Tex" parent="Map/PaintingV4" index="0" unique_id=662509570]
 material_override = SubResource("StandardMaterial3D_wsu2k")
 
-[node name="StaticBody3D" parent="Map/PaintingV4" index="1" unique_id=1050198515]
+[node name="StaticBody3D" parent="Map/PaintingV4" index="1" unique_id=520156998]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV4/StaticBody3D" index="1" unique_id=1696638112]
@@ -951,13 +1034,13 @@ script = ExtResource("9_6iyac")
 title = "Luther disguised as \"Junker Jörg\" in 1521"
 description = "By Lucas Cranach the Elder"
 
-[node name="PaintingV5" parent="Map" index="13" unique_id=214524021]
+[node name="PaintingV5" parent="Map" index="13" unique_id=698047990]
 transform = Transform3D(-4.371139e-08, -1, 0, 0, 0, -1, 1, -4.371139e-08, 0, 8.088678, 2, 9.699999)
 
-[node name="PaintingV5Tex" parent="Map/PaintingV5" index="0" unique_id=1144697203]
+[node name="PaintingV5Tex" parent="Map/PaintingV5" index="0" unique_id=1551222980]
 material_override = SubResource("StandardMaterial3D_k12tt")
 
-[node name="StaticBody3D" parent="Map/PaintingV5" index="1" unique_id=635147563]
+[node name="StaticBody3D" parent="Map/PaintingV5" index="1" unique_id=625218753]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PaintingV5/StaticBody3D" index="1" unique_id=1048701349]
@@ -971,10 +1054,10 @@ He famously refused to recant unless convinced by Scripture, stating, \"Here I s
 
 By Anton von Werner"
 
-[node name="PrintingPress" parent="Map" index="14" unique_id=570968789]
+[node name="PrintingPress" parent="Map" index="14" unique_id=385921463]
 transform = Transform3D(-1.0392303, 0, -0.60000014, 0, 1.1999999, 0, 0.60000014, 0, -1.0392303, -12.075, 1.0263805, 2.5)
 
-[node name="StaticBody3D" parent="Map/PrintingPress" index="2" unique_id=651568529]
+[node name="StaticBody3D" parent="Map/PrintingPress" index="2" unique_id=373494452]
 collision_layer = 5
 
 [node name="InteractComp" type="Node" parent="Map/PrintingPress/StaticBody3D" index="1" unique_id=2135662708]
@@ -985,8 +1068,38 @@ script = ExtResource("9_6iyac")
 title = "Printing Press"
 description = "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material."
 
-[node name="Table1" parent="Map" index="15" unique_id=785826579]
+[node name="Table1" parent="Map" index="15" unique_id=799362544]
 transform = Transform3D(0.5500001, 0, -0.95262796, 0, 1.1, 0, 0.95262796, 0, 0.5500001, 1.2249999, 0, 2.6102886)
+
+[node name="TV" parent="Map" index="16" unique_id=2026897511]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, -11.549358, 1.2303634, -1.9633856)
+
+[node name="TVScreen" parent="Map/TV" index="0" unique_id=706286885]
+surface_material_override/0 = SubResource("StandardMaterial3D_aa8k8")
+
+[node name="StaticBody3D" parent="Map/TV" index="1" unique_id=2070750216]
+collision_layer = 5
+
+[node name="InteractComp" type="Node" parent="Map/TV/StaticBody3D" index="1" unique_id=629616341]
+script = ExtResource("8_d1ilt")
+
+[node name="TvComp" type="Node" parent="Map/TV/StaticBody3D" index="2" unique_id=1722460607 node_paths=PackedStringArray("player")]
+script = ExtResource("42_aa8k8")
+player = NodePath("../../../../SubViewport/VideoStreamPlayer")
+
+[node name="InspectableComp" type="Node" parent="Map/TV/StaticBody3D" index="3" unique_id=266394308]
+script = ExtResource("9_6iyac")
+title = "Printng Press Demo"
+description = "Press [E] to Interact"
+
+[node name="Table3" type="MeshInstance3D" parent="Map" unique_id=1858612265]
+transform = Transform3D(2.12132, 0, 0.7778175, 0, 1.1, 0, -2.1213205, 0, 0.7778174, -11.791216, 0, -1.9223971)
+mesh = SubResource("ArrayMesh_uidff")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Map/Table3" unique_id=1314795798]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Map/Table3/StaticBody3D" unique_id=1070683262]
+shape = SubResource("ConcavePolygonShape3D_36pet")
 
 [node name="LightmapGI" type="LightmapGI" parent="Map" unique_id=580338742]
 quality = 3
@@ -1012,7 +1125,7 @@ mesh = SubResource("ArrayMesh_ftt2c")
 
 [node name="PaintingV4Tex" type="MeshInstance3D" parent="Map/PaintingV14" unique_id=1774035331]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0064287186, -1.5, 0.0056120157)
-material_override = SubResource("StandardMaterial3D_hdf80")
+material_override = SubResource("StandardMaterial3D_kqrg6")
 mesh = SubResource("ArrayMesh_dr114")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Map/PaintingV14" unique_id=519889954]
@@ -1039,7 +1152,7 @@ mesh = SubResource("ArrayMesh_2cjad")
 
 [node name="PaintingV4Tex" type="MeshInstance3D" parent="Map/PaintingV8" unique_id=2113574674]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006180875, -1.5, 0)
-material_override = SubResource("StandardMaterial3D_ueoa1")
+material_override = SubResource("StandardMaterial3D_s8vy0")
 mesh = SubResource("ArrayMesh_neg2b")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Map/PaintingV8" unique_id=1919278900]
@@ -1424,7 +1537,7 @@ mesh = SubResource("ArrayMesh_mlkm8")
 
 [node name="PaintingV1Tex" type="MeshInstance3D" parent="Map/PaintingV17" unique_id=700471492]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014826745, -0.5, 0)
-material_override = SubResource("StandardMaterial3D_aqgau")
+material_override = SubResource("StandardMaterial3D_nwwfm")
 mesh = SubResource("ArrayMesh_kl5hx")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Map/PaintingV17" unique_id=27946405]
@@ -1494,6 +1607,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -19, 7.9000015)
 gizmo_extents = 1.0
 
 [connection signal="DoInteract" from="Map/Cassette/StaticBody3D/InteractComp" to="Map/Cassette/StaticBody3D/AudioComp" method="DoInteract"]
+[connection signal="DoInteract" from="Map/TV/StaticBody3D/InteractComp" to="Map/TV/StaticBody3D/TvComp" method="DoInteract"]
 [connection signal="DoInteract" from="Map/PaintingV14/StaticBody3D/InteractComp" to="Map/PaintingV14/StaticBody3D/TeleportComp" method="DoInteract"]
 [connection signal="DoInteract" from="Map/Cassette2/StaticBody3D/InteractComp" to="Map/Cassette2/StaticBody3D/AudioComp" method="DoInteract"]
 [connection signal="DoInteract" from="Map/Cassette3/StaticBody3D/InteractComp" to="Map/Cassette3/StaticBody3D/AudioComp" method="DoInteract"]

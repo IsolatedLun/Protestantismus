@@ -5,7 +5,7 @@ public partial class AudioManager : Node {
     AudioStreamPlayer player;
 
     public override void _UnhandledKeyInput(InputEvent @ev) {
-        if(@ev.IsActionPressed(Consts.InputMap.Space) && player.Playing)
+        if(@ev.IsActionPressed(Consts.InputMap.PauseMusic) && player.Playing)
             HandleAudioStop();
     }
 

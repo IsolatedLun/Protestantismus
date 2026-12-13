@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmcn2xqs4ouea"
-path.s3tc="res://.godot/imported/Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de\'_rossi_e_giulio_de\'_medici,_1518,_03.jpg-6888c29b7baa66a82bf186e6a9fa47d9.s3tc.ctex"
+uid="uid://roi14nwo7arx"
+path.s3tc="res://.godot/imported/1920px-Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de\'_rossi_e_giulio_de\'_medici,_1518,_03.jpg-12d423a87f37ef49e4c6cd8eb3c9b067.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Research/Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de'_rossi_e_giulio_de'_medici,_1518,_03.jpg"
-dest_files=["res://.godot/imported/Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de\\'_rossi_e_giulio_de\\'_medici,_1518,_03.jpg-6888c29b7baa66a82bf186e6a9fa47d9.s3tc.ctex"]
+source_file="res://Research/1920px-Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de'_rossi_e_giulio_de'_medici,_1518,_03.jpg"
+dest_files=["res://.godot/imported/1920px-Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de\\'_rossi_e_giulio_de\\'_medici,_1518,_03.jpg-12d423a87f37ef49e4c6cd8eb3c9b067.s3tc.ctex"]
 
 [params]
 

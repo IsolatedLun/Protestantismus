@@ -7,8 +7,10 @@ public partial class TeleportManager : Node {
     Vector3 lastPoint;
 
     public override void _UnhandledKeyInput(InputEvent @ev) {
-        if(@ev.IsActionPressed(Consts.InputMap.TeleportBack))
+        if(@ev.IsActionPressed(Consts.InputMap.TeleportBack)) {
             gameAuto.Player.GlobalPosition = lastPoint;
+            gameAuto.Player.CanFly = false;
+        }
     }
 
     public override void _Ready() {
@@ -24,5 +26,6 @@ public partial class TeleportManager : Node {
     void HandleTeleport(Node3D p) {
         lastPoint = gameAuto.Player.GlobalPosition;
         gameAuto.Player.GlobalPosition = p.GlobalPosition;
+        gameAuto.Player.CanFly = true;
     }
 }
